@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEMOR — Installer</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+body { font-family: sans-serif; background: #0a0a14; color: #eee; text-align: center; padding: 40px 16px; }
+h1 { color: #00ff88; }
+.ray { display: block; margin: 0 auto 12px; }
+.card { background: #12121e; border: 1px solid #00ff8833; border-radius: 12px;
+        padding: 20px; max-width: 500px; margin: 20px auto; }
+esp-web-install-button { display: block; margin: 20px auto; }
+button { background: #00ff88; color: #000; border: none; border-radius: 10px;
+         padding: 14px 28px; font-size: 1.1em; font-weight: bold; cursor: pointer; }
+button:hover { filter: brightness(1.1); }
+small { color: #666; }
+code { background: #1f1f30; padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<svg class="ray" width="140" height="75" viewBox="0 0 110 60">
+  <polygon points="55,10 5,32 55,26 105,32" fill="#00ff88"/>
+  <circle cx="42" cy="23" r="2.5" fill="#000"/>
+  <circle cx="68" cy="23" r="2.5" fill="#000"/>
+  <path d="M55,26 L50,56 M55,26 L60,56" stroke="#00ff88" stroke-width="2" fill="none"/>
+</svg>
+
+<h1>NEMOR</h1>
+<small>0.1 (beta) — by idkpunh &amp; deepseek</small>
+
+<div class="card">
+  <p>Custom firmware for <b>M5StickC Plus 2</b></p>
+  <p>Wi-Fi Scanner · CPU Temp · Snake · IR Blaster · Web Server</p>
+
+  <esp-web-install-button manifest="manifest.json">
+    <button slot="activate">⚡ Install NEMOR</button>
+    <span slot="unsupported">
+      Your browser doesn't support WebSerial. Use Chrome or Edge (desktop).
+    </span>
+    <span slot="not-allowed">
+      WebSerial requires HTTPS. You're probably not on github.io — use <code>https://</code>.
+    </span>
+  </esp-web-install-button>
+</div>
+
+<div class="card" style="text-align:left">
+  <b style="color:#00ff88">Alternative: install from terminal</b>
+  <p>Linux / macOS:</p>
+  <pre style="background:#1f1f30;padding:10px;border-radius:6px;overflow:auto">curl -fsSL https://твой-ник.github.io/nemor/install.sh | bash</pre>
+  <p>Windows (PowerShell):</p>
+  <pre style="background:#1f1f30;padding:10px;border-radius:6px;overflow:auto">iwr -useb https://твой-ник.github.io/nemor/install.ps1 | iex</pre>
+</div>
+
+</body>
+</html>
