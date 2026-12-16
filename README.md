@@ -1,4 +1,4 @@
-# NEMOR 0.1 (beta) ⚡
+# NEMOR
 
 Custom firmware for **M5StickC Plus 2** by **idkpunh** & **deepseek**.
 
