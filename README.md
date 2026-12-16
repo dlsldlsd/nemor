@@ -4,9 +4,10 @@ Custom firmware for **M5StickC Plus 2** by **idkpunh** & **deepseek**.
 
 Mascot: **electric ray** ⚡
 
-![Version](https://img.shields.io/badge/version-0.1%20(beta)-00ff88)
-![Platform](https://img.shields.io/badge/platform-M5StickC%20Plus%202-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Version](https://img.shields.io/badge/version-0.2%20(beta)-00ff88)](https://github.com/dlsldlsd/nemor/releases)
+[![Platform](https://img.shields.io/badge/platform-M5StickC%20Plus%202-blue)](https://docs.m5stack.com/en/core/M5StickC%20PLUS%202)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Web Installer](https://img.shields.io/badge/install-web%20installer-00ff88)](https://dlsldlsd.github.io/nemor/)
 
 ---
 
